@@ -1,0 +1,5 @@
+# Large PDF file (too big for GitHub)
+*.pdf
+
+# System files
+.DS_Store
